@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wishlist - Estás Invitado a mi Fiesta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body class="pagina-interna">
+
+<header class="encabezado-interno">
+  <div class="justificacion encabezado-fila">
+    <a class="inicio" href="index.html" aria-label="Volver al inicio">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    </a>
+    <div class="titulo">
+      <h1>Wishlist</h1>
+    </div>
+    <div class="musicalizate">
+      <button class="boton-reproducir" id="boton-musica" aria-label="Reproducir música" aria-expanded="false">&#9658;</button>
+      <span>Musicalizate</span>
+    </div>
+  </div>
+  <nav class="navegacion menu-responsive" aria-label="Navegación principal">
+    <div class="justificacion">
+      <button type="button" class="boton-menu" id="boton-menu" aria-expanded="false" aria-controls="enlaces-menu">
+        <span class="icono-menu" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>Menú</span>
+      </button>
+      <ul id="enlaces-menu">
+        <li><a href="wishlist.html">Wishlist</a></li>
+        <li><a href="invitados.html">Invitados</a></li>
+        <li><a href="comida.html">Comida</a></li>
+        <li><a href="subasta.html">Subasta</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="justificacion">
+    <div class="panel-spotify" id="panel-spotify" hidden>
+        <iframe data-testid="embed-iframe"
+        style="border-radius:12px"
+        src="https://open.spotify.com/embed/playlist/1iRMPr81sF43rdSco7Aq9C?utm_source=generator"
+        width="100%"
+        height="300"
+        frameBorder="0"
+        allowfullscreen=""
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+        </iframe>
+    </div>
+  </div>
+</header>
+
+<section class="wishlist-pagina">
+  <div class="justificacion">
+    <div class="grilla-marcadores">
+
+       <a href="https://www.mercadolibre.com.ar/p/MLA19154266?matt_tool=89488245&pdp_filters=item_id:MLA1965638750&ua=KcWIxhoiO_buj6NUnEENrD_FlGDl4ell_3ooXisEjxj1CRI#origin=share&sid=share&wid=MLA1965638750&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-1.webp" alt="Lavarropas"></div><span class="nombre-articulo">Lavarropas</span>
+      </a>
+       <a href="https://articulo.mercadolibre.com.ar/MLA-901173739?matt_tool=89488245&ua=7egFcPyVYT7Qt88D_QyahxtYKCBFS9tgH1a5jZejZxc6ssw#origin=share&sid=share&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-2.webp" alt="Guantes"></div><span class="nombre-articulo">Guantes</span>
+      </a>
+       <a href="https://www.mercadolibre.com.ar/p/MLA70528548?matt_tool=89488245&pdp_filters=item_id:MLA1842643387&ua=HzO09dQC5WU7bFdv0BG8MN2fk9RN9gG4bxsv3BaPKJ6NU6I#origin=share&sid=share&wid=MLA1842643387&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-3.webp" alt="Guantes"></div><span class="nombre-articulo">Guantes</span>
+      </a>
+       <a href="https://articulo.mercadolibre.com.ar/MLA-1977906852?attributes=COLOR_SECONDARY_COLOR:TmVncm8gRGV0YWxsZSBncmlz,FABRIC_DESIGN:TGlzbw==&matt_tool=89488245&ua=oa7tEiqDZAoss2HYw6kGCgEBXhmolDtLmFEfygO1qXfDuUE#origin=share&sid=share&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-4.webp" alt="Mochila"></div><span class="nombre-articulo">Mochila</span>
+      </a>
+       <a href="https://www.mercadolibre.com.ar/p/MLA15506626?matt_tool=89488245&pdp_filters=item_id:MLA1105021025&ua=KsI6gPBRvnA4ELBFgHaJrAyabTiflTyuZxqo3zQfYNE6pHU#origin=share&sid=share&wid=MLA1105021025&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-5.webp" alt="Termo"></div><span class="nombre-articulo">Termo</span>
+      </a>
+       <a href="https://www.mercadolibre.com.ar/p/MLA45696980?matt_tool=89488245&pdp_filters=item_id:MLA1693470515&ua=mwg5xY95Bth4QnGyjhzdLDD9rQLU57t8FQ0iH_SLSakmiF4#origin=share&sid=share&wid=MLA1693470515&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-6.webp" alt="Ejercitador"></div><span class="nombre-articulo">Ejercitador</span>
+      </a>
+       <a href="https://www.mercadolibre.com.ar/up/MLAU3412228992?matt_tool=89488245&pdp_filters=item_id:MLA1526374557&ua=rrbkUMRSfa_N3cjICC0vXPUPaOEd-8UMBTZ7VhHs8zh9Kuo#origin=share&sid=share&wid=MLA1526374557&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-7.webp" alt="Soporte"></div><span class="nombre-articulo">Soporte</span>
+      </a>
+       <a href="https://moto.mercadolibre.com.ar/MLA-3885686806?matt_tool=89488245&ua=c4fNGkYmjvqcHyOXLYsyeePqmZ493CVYWK_EcuWrGvN_22s#origin=share&sid=share&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-8.webp" alt="Moto"></div><span class="nombre-articulo">Moto</span>
+      </a>
+       <a href="https://www.mercadolibre.com.ar/p/MLA6078991?matt_tool=89488245&pdp_filters=item_id:MLA1102186014&ua=c4x8FXohPyUbi0CpVwFXdW9F9sCPrcv4HGJdXHteTcH_NQ0#origin=share&sid=share&wid=MLA1102186014&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-9.webp" alt="Ventilador"></div><span class="nombre-articulo">Ventilador</span>
+      </a>
+       <a href="https://www.mercadolibre.com.ar/p/MLA66850209?matt_tool=89488245&pdp_filters=item_id:MLA3448465094&ua=OHa4ME5cxxj0Dr91Jjcm8_VCHBJaJvMLQklDG9jnxVLtz48#origin=share&sid=share&wid=MLA3448465094&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-10.webp" alt="Televisor"></div><span class="nombre-articulo">Televisor</span>
+      </a>
+       <a href="https://articulo.mercadolibre.com.ar/MLA-1454861139?matt_tool=89488245&ua=Y7bVWhDk2F5pc9WZfINIgWXp6SwuPnXRT-nn7AEKJPkRSZA#origin=share&sid=share&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-11.webp" alt="Lámpara"></div><span class="nombre-articulo">Lámpara</span>
+      </a>
+       <a href="https://www.mercadolibre.com.ar/p/MLA50378785?matt_tool=89488245&pdp_filters=item_id:MLA2038949197&ua=H4pV_G77Y9B1rG6ZyBo_9i5OnqeHNthNHJ2DOY_od9bcQnA#origin=share&sid=share&wid=MLA2038949197&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-12.webp" alt="Gráfica"></div><span class="nombre-articulo">Gráfica</span>
+      </a>
+       <a href="https://www.mercadolibre.com.ar/p/MLA59448105?matt_tool=89488245&pdp_filters=item_id:MLA1669072727&ua=5OS_3LiqIyWivKZ3ABQ2kcv8GEo5pSk60VlBMBkcu2ct5sQ#origin=share&sid=share&wid=MLA1669072727&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-13.webp" alt="Monitor"></div><span class="nombre-articulo">Monitor</span>
+      </a>
+       <a href="https://www.mercadolibre.com.ar/p/MLA59448105?matt_tool=89488245&pdp_filters=item_id:MLA1669072727&ua=5OS_3LiqIyWivKZ3ABQ2kcv8GEo5pSk60VlBMBkcu2ct5sQ#origin=share&sid=share&wid=MLA1669072727&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-14.webp" alt="Cámara"></div><span class="nombre-articulo">Cámara</span>
+      </a>
+       <a href="https://www.mercadolibre.com.ar/p/MLA54267098?matt_tool=89488245&pdp_filters=item_id:MLA1549780363&ua=tFn_HJQ2J_glB7LbZkn3W1yeKfrkY2D1FqjJSZ1nVsIm55A#origin=share&sid=share&wid=MLA1549780363&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-15.webp" alt="Proyector"></div><span class="nombre-articulo">Proyector</span>
+      </a>
+       <a href="https://www.mercadolibre.com.ar/p/MLA47691934?matt_tool=89488245&pdp_filters=item_id:MLA1595697243&ua=08xHUjWiXNxOOpTIFGNL8NLN7X6wqKhfK5VE20zP4TljBWc#origin=share&sid=share&wid=MLA1595697243&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-16.webp" alt="Parlante"></div><span class="nombre-articulo">Parlante</span>
+      </a>
+       <a href="https://www.mercadolibre.com.ar/p/MLA2067795809?matt_tool=89488245&pdp_filters=item_id:MLA2156525014&ua=01ajyncQ5rpvkmiBGQ_RBb-_EqZQTuUoMkC9sY_GqTpMQR4#origin=share&sid=share&wid=MLA2156525014&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-17.webp" alt="Gaseosa"></div><span class="nombre-articulo">Gaseosa</span>
+      </a>
+       <a href="https://auto.mercadolibre.com.ar/MLA-2130164511?matt_tool=89488245&ua=srzTam47Skfd7R_n2_M9tp2oe375PzJF5AYaW0xxUVOTZoc#origin=share&sid=share&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-18.webp" alt="Auto"></div><span class="nombre-articulo">Auto</span>
+      </a>
+       <a href="https://www.mercadolibre.com.ar/p/MLA62640260?matt_tool=89488245&pdp_filters=item_id:MLA2052230093&ua=b1H-cCIzwjfxIoV6KtvQxebnTDjs3Um4T0muVp_UdvCbG0o#origin=share&sid=share&wid=MLA2052230093&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-19.webp" alt="Pistolas"></div><span class="nombre-articulo">Pistolas</span>
+      </a>
+       <a href="https://www.mercadolibre.com.ar/up/MLAU3785746384?matt_tool=89488245&pdp_filters=item_id:MLA2844662014&ua=f0hxs_nZGmArMGkDJEkPDx9QtMqgzPSEzbB1Gl2_rTaXmm8#origin=share&sid=share&wid=MLA2844662014&action=copy" target="_blank">
+      <div class="marcador"><img src="img/wishlist-20.webp" alt="Videojuego"></div><span class="nombre-articulo">Videojuego</span>
+      </a>
+
+    </div>
+    <h2 class="mensaje-final">Espero que te sirva !!</h2>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

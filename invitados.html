@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invitados - Estás Invitado a mi Fiesta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body class="pagina-interna">
+
+<header class="encabezado-interno">
+  <div class="justificacion encabezado-fila">
+    <a class="inicio" href="index.html" aria-label="Volver al inicio">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    </a>
+    <div class="titulo">
+      <h1>Invitados</h1>
+    </div>
+    <div class="musicalizate">
+      <button class="boton-reproducir" id="boton-musica" aria-label="Reproducir música" aria-expanded="false">&#9658;</button>
+      <span>Musicalizate</span>
+    </div>
+  </div>
+  <nav class="navegacion menu-responsive" aria-label="Navegación principal">
+    <div class="justificacion">
+      <button type="button" class="boton-menu" id="boton-menu" aria-expanded="false" aria-controls="enlaces-menu">
+        <span class="icono-menu" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>Menú</span>
+      </button>
+      <ul id="enlaces-menu">
+        <li><a href="wishlist.html">Wishlist</a></li>
+        <li><a href="invitados.html">Invitados</a></li>
+        <li><a href="comida.html">Comida</a></li>
+        <li><a href="subasta.html">Subasta</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="justificacion">
+    <div class="panel-spotify" id="panel-spotify" hidden>
+        <iframe data-testid="embed-iframe"
+        style="border-radius:12px"
+        src="https://open.spotify.com/embed/playlist/1iRMPr81sF43rdSco7Aq9C?utm_source=generator"
+        width="100%"
+        height="300"
+        frameBorder="0"
+        allowfullscreen=""
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+        </iframe>
+    </div>
+  </div>
+</header>
+
+<section class="wishlist-pagina">
+  <div class="justificacion">
+    <div class="grilla-marcadores">
+      <div class="marcador"><img src="img/invitado-1.avif" alt="polaco"><span>El Polaco</span></div>
+      <div class="marcador"><img src="img/invitado-2.jpg" alt="obama"><span>Obama</span></div>
+      <div class="marcador"><img src="img/invitado-3.jpg" alt="ricky-martin"><span>Ricky Martin</span></div>
+      <div class="marcador"><img src="img/invitado-4.webp" alt="messi"><span>Messi</span></div>
+      <div class="marcador"><img src="img/invitado-5.jpg" alt="messi2"><span>Messi Prime</span></div>
+      <div class="marcador"><img src="img/invitado-6.jpg" alt="einstein"><span>Albert Einstein</span></div>
+      <div class="marcador"><img src="img/invitado-7.jpg" alt="duki"><span>Duki</span></div>
+      <div class="marcador"><img src="img/invitado-8.jpg" alt="shrek"><span>Shrek</span></div>
+      <div class="marcador"><img src="img/invitado-9.webp" alt="Tony Stark"><span>Tony Stark</span></div>
+      <div class="marcador"><img src="img/invitado-10.webp" alt="El chavo"><span>El Chavo</span></div>
+      <div class="marcador"><img src="img/invitado-11.avif" alt="Goku"><span>Goku</span></div>
+      <div class="marcador"><img src="img/invitado-12.png" alt="Heisenberg"><span>Heisenberg</span></div>
+      <div class="marcador"><img src="img/invitado-13.jpg" alt="Jesus"><span>Jesus</span></div>
+      <div class="marcador"><img src="img/invitado-14.webp" alt="Milhouse"><span>Milhouse</span></div>
+      <div class="marcador"><img src="img/invitado-15.jpg" alt="Spiderman"><span>Spiderman (Andrew)</span></div>
+      <div class="marcador"><img src="img/invitado-16.webp" alt="CJ"><span>CJ</span></div>
+      <div class="marcador"><img src="img/invitado-17.png" alt="Tralalero Tralala"><span>Tralalero Tralala</span></div>
+      <div class="marcador"><img src="img/invitado-18.jpg" alt="Charly Brown"><span>Charly Brown</span></div>
+      <div class="marcador"><img src="img/invitado-19.webp" alt="Don ramon"><span>Don Ramon</span></div>
+      <div class="marcador"><img src="img/invitado-20.png" alt="Bob"><span>Bob</span></div>
+    </div>
+    <h2 class="mensaje-final-invitados">Por si alguien te cae mal...</h2>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

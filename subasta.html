@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subasta - Estás Invitado a mi Fiesta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body class="pagina-interna">
+
+<header class="encabezado-interno">
+  <div class="justificacion encabezado-fila">
+    <a class="inicio" href="index.html" aria-label="Volver al inicio">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    </a>
+    <div class="titulo">
+      <h1>Subasta</h1>
+    </div>
+    <div class="musicalizate">
+      <button class="boton-reproducir" id="boton-musica" aria-label="Reproducir música" aria-expanded="false">&#9658;</button>
+      <span>Musicalizate</span>
+    </div>
+  </div>
+  <nav class="navegacion menu-responsive" aria-label="Navegación principal">
+    <div class="justificacion">
+      <button type="button" class="boton-menu" id="boton-menu" aria-expanded="false" aria-controls="enlaces-menu">
+        <span class="icono-menu" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>Menú</span>
+      </button>
+      <ul id="enlaces-menu">
+        <li><a href="wishlist.html">Wishlist</a></li>
+        <li><a href="invitados.html">Invitados</a></li>
+        <li><a href="comida.html">Comida</a></li>
+        <li><a href="subasta.html" aria-current="page">Subasta</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="justificacion">
+    <div class="panel-spotify" id="panel-spotify" hidden>
+        <iframe data-testid="embed-iframe"
+        style="border-radius:12px"
+        src="https://open.spotify.com/embed/playlist/1iRMPr81sF43rdSco7Aq9C?utm_source=generator"
+        width="100%"
+        height="300"
+        frameBorder="0"
+        allowfullscreen=""
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+        </iframe>
+    </div>
+  </div>
+</header>
+<main class="justificacion subasta">
+  <section class="contador-subasta" aria-label="Cierre de la subasta">
+    <h2>La subasta termina en</h2>
+    <p id="contador-subasta" role="timer"></p>
+    <p>1 de abril de 2027 · 23:59 h (Argentina)</p>
+  </section>
+  <div class="barra-subasta">
+    <p>Subasta de mis cosas para la financiación del cumple</p>
+    <div>
+      <button type="button" class="btn btn-outline-dark" id="ver-catalogo">Catálogo</button>
+      <button type="button" class="btn btn-outline-dark" id="ver-ofertas">Mis ofertas</button>
+    </div>
+  </div>
+  <p id="mensaje-subasta" role="status"></p>
+  <section id="contenido-subasta">
+    <!-- Catálogo y Mis ofertas comparten estas tarjetas. -->
+    <section id="vista-catalogo" aria-labelledby="titulo-catalogo">
+      <h2 id="titulo-catalogo" tabindex="-1">Productos en subasta</h2>
+      <p id="sin-ofertas" hidden>Todavía no hiciste ninguna oferta.</p>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+        <div class="col" data-tarjeta="1">
+          <article class="producto-subasta">
+
+            <img class="imagen-subasta" src="img/bicicleta.jpg" alt="Bicicleta urbana">
+            <div class="producto-cuerpo">
+              <h3>Bicicleta urbana</h3>
+              <p><span class="etiqueta-importe">Oferta más alta</span> <strong class="importe-producto"></strong></p>
+              <p class="estado-producto">Subasta abierta</p>
+              <button type="button" class="btn btn-primary" data-producto="1">Ver producto</button>
+            </div>
+          </article>
+        </div>
+        <div class="col" data-tarjeta="2">
+          <article class="producto-subasta">
+
+            <img class="imagen-subasta" src="img/camara.jpg" alt="Cámara compacta">
+            <div class="producto-cuerpo">
+              <h3>Cámara compacta</h3>
+              <p><span class="etiqueta-importe">Oferta más alta</span> <strong class="importe-producto"></strong></p>
+              <p class="estado-producto">Subasta abierta</p>
+              <button type="button" class="btn btn-primary" data-producto="2">Ver producto</button>
+            </div>
+          </article>
+        </div>
+        <div class="col" data-tarjeta="3">
+          <article class="producto-subasta">
+
+            <img class="imagen-subasta" src="img/lampara.webp" alt="Lámpara de escritorio">
+            <div class="producto-cuerpo">
+              <h3>Lámpara de escritorio</h3>
+              <p><span class="etiqueta-importe">Oferta más alta</span> <strong class="importe-producto"></strong></p>
+              <p class="estado-producto">Subasta abierta</p>
+              <button type="button" class="btn btn-primary" data-producto="3">Ver producto</button>
+            </div>
+          </article>
+        </div>
+        <div class="col" data-tarjeta="4">
+          <article class="producto-subasta">
+
+            <img class="imagen-subasta" src="img/pelota.webp" alt="Pelota de fútbol">
+            <div class="producto-cuerpo">
+              <h3>Pelota de fútbol</h3>
+              <p><span class="etiqueta-importe">Oferta más alta</span> <strong class="importe-producto"></strong></p>
+              <p class="estado-producto">Subasta abierta</p>
+              <button type="button" class="btn btn-primary" data-producto="4">Ver producto</button>
+            </div>
+          </article>
+        </div>
+        <div class="col" data-tarjeta="5">
+          <article class="producto-subasta">
+
+            <img class="imagen-subasta" src="img/campera-jean.webp" alt="Campera de jean">
+            <div class="producto-cuerpo">
+              <h3>Campera de jean</h3>
+              <p><span class="etiqueta-importe">Oferta más alta</span> <strong class="importe-producto"></strong></p>
+              <p class="estado-producto">Subasta abierta</p>
+              <button type="button" class="btn btn-primary" data-producto="5">Ver producto</button>
+            </div>
+          </article>
+        </div>
+        <div class="col" data-tarjeta="6">
+          <article class="producto-subasta">
+
+            <img class="imagen-subasta" src="img/auriculares.jpg" alt="Auriculares">
+            <div class="producto-cuerpo">
+              <h3>Auriculares</h3>
+              <p><span class="etiqueta-importe">Oferta más alta</span> <strong class="importe-producto"></strong></p>
+              <p class="estado-producto">Subasta abierta</p>
+              <button type="button" class="btn btn-primary" data-producto="6">Ver producto</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Información de cada producto. Solo se muestra el seleccionado. -->
+    <section id="vista-producto" class="detalle-subasta" hidden aria-labelledby="titulo-producto">
+      <div>
+        <article class="panel-subasta" data-detalle="1" hidden>
+
+          <img class="imagen-subasta" src="img/bicicleta.jpg" alt="Bicicleta urbana">
+          <h2>Bicicleta urbana</h2>
+          <p>Mi bicicleta de paseos cortos. Tiene rodado 26, canasto delantero y algunas marcas de uso.</p>
+          <p>Precio base <strong>$50.000</strong></p>
+        </article>
+        <article class="panel-subasta" data-detalle="2" hidden>
+
+          <img class="imagen-subasta" src="img/camara.jpg" alt="Cámara compacta">
+          <h2>Cámara compacta</h2>
+          <p>La cámara que me acompañó en mis primeras fotos. Incluye funda y correa.</p>
+          <p>Precio base <strong>$40.000</strong></p>
+        </article>
+        <article class="panel-subasta" data-detalle="3" hidden>
+
+          <img class="imagen-subasta" src="img/lampara.webp" alt="Lámpara de escritorio">
+          <h2>Lámpara de escritorio</h2>
+          <p>Lámpara de brazo articulado que usé para dibujar y estudiar. Funciona y tiene base metálica.</p>
+          <p>Precio base <strong>$12.000</strong></p>
+        </article>
+        <article class="panel-subasta" data-detalle="4" hidden>
+
+          <img class="imagen-subasta" src="img/pelota.webp" alt="Pelota de fútbol">
+          <h2>Pelota de fútbol</h2>
+          <p>La pelota de los partidos con amigos. Está usada y lista para otra tarde en la plaza.</p>
+          <p>Precio base <strong>$8.000</strong></p>
+        </article>
+        <article class="panel-subasta" data-detalle="5" hidden>
+
+          <img class="imagen-subasta" src="img/campera-jean.webp" alt="Campera de jean">
+          <h2>Campera de jean</h2>
+          <p>Mi campera de jean azul, talle M. Tiene bolsillos delanteros y un desgaste propio del uso.</p>
+          <p>Precio base <strong>$18.000</strong></p>
+        </article>
+        <article class="panel-subasta" data-detalle="6" hidden>
+
+          <img class="imagen-subasta" src="img/auriculares.jpg" alt="Auriculares">
+          <h2>Auriculares</h2>
+          <p>Mis auriculares de vincha con cable. Incluyen adaptador y una funda para guardarlos.</p>
+          <p>Precio base <strong>$15.000</strong></p>
+        </article>
+      </div>
+      <div class="panel-subasta">
+        <h2 id="titulo-producto" class="visualmente-oculto" tabindex="-1">Producto seleccionado</h2>
+        <h3 id="estado-detalle">Subasta abierta</h3>
+        <p>Oferta más alta <strong id="importe-actual"></strong></p>
+
+        <form id="formulario-importe">
+          <label for="importe-subasta">Tu oferta en pesos</label>
+          <input class="form-control" id="importe-subasta" name="importe" type="number" max="999999999" step="1" required>
+          <button type="submit" class="btn btn-primary" id="boton-ofertar" aria-expanded="false" aria-controls="datos-oferta">Ofertar</button>
+        </form>
+
+        <div id="datos-oferta" hidden>
+          <h3 class="mt-3">Tus datos</h3>
+          <form id="formulario-datos" novalidate autocomplete="off">
+            <label for="nombre">Nombre</label>
+            <input class="form-control" id="nombre" name="nombre" type="text" maxlength="50" autocomplete="given-name" required>
+            <label for="apellido">Apellido</label>
+            <input class="form-control" id="apellido" name="apellido" type="text" maxlength="50" autocomplete="family-name" required>
+            <label for="correo">Correo electrónico</label>
+            <input class="form-control" id="correo" name="correo" type="email" maxlength="150" autocomplete="email" required>
+            <label for="dni">DNI</label>
+            <input class="form-control" id="dni" name="dni" type="text" inputmode="numeric" pattern="[0-9]{7,8}" maxlength="8" required>
+            <h3>Datos de la tarjeta</h3>
+            <label for="titular">Titular</label>
+            <input class="form-control" id="titular" name="titular" type="text" maxlength="100" autocomplete="off" required>
+            <label for="tarjeta">Número de tarjeta</label>
+            <input class="form-control" id="tarjeta" name="tarjeta" type="text" inputmode="numeric" pattern="[0-9 ]{13,23}" maxlength="23" autocomplete="off" required>
+            <label for="vencimiento">Vencimiento</label>
+            <input class="form-control" id="vencimiento" name="vencimiento" type="month" autocomplete="off" required>
+            <label for="cvv">Código de seguridad</label>
+            <input class="form-control" id="cvv" name="cvv" type="text" inputmode="numeric" pattern="[0-9]{3,4}" maxlength="4" autocomplete="off" required>
+            <button type="submit" class="btn btn-primary">Revisar datos</button>
+          </form>
+
+          <div id="resumen-oferta" class="resumen-datos" hidden>
+            <h3 class="mt-3">Confirmá tus datos</h3>
+            <p id="resumen-nombre"></p>
+            <p id="resumen-correo"></p>
+            <p>DNI <span id="resumen-dni"></span></p>
+            <p>Tarjeta terminada en <span id="resumen-terminacion"></span> · Vence <span id="resumen-vencimiento"></span></p>
+            <p>Titular <span id="resumen-titular"></span></p>
+            <p>Tu oferta <strong id="resumen-importe"></strong></p>
+            <p>El cobro se realizará al cierre si tu oferta es la ganadora.</p>
+            <button type="button" class="btn btn-outline-dark" id="editar-datos">Editar datos</button>
+            <button type="button" class="btn btn-primary" id="confirmar-oferta">Confirmar oferta</button>
+          </div>
+        </div>
+
+        <h3 class="mt-3">Postores</h3>
+        <ol class="postores" data-postores="1" hidden>
+          <li data-monto="52000"><span>Juan</span><strong>$52.000</strong></li>
+          <li data-monto="51000"><span>Brandon</span><strong>$51.000</strong></li>
+        </ol>
+        <ol class="postores" data-postores="2" hidden>
+          <li data-monto="42000"><span>Juan</span><strong>$42.000</strong></li>
+          <li data-monto="41000"><span>Brandon</span><strong>$41.000</strong></li>
+        </ol>
+        <ol class="postores" data-postores="3" hidden>
+          <li data-monto="14000"><span>Juan</span><strong>$14.000</strong></li>
+          <li data-monto="13000"><span>Brandon</span><strong>$13.000</strong></li>
+        </ol>
+        <ol class="postores" data-postores="4" hidden>
+          <li data-monto="10000"><span>Juan</span><strong>$10.000</strong></li>
+          <li data-monto="9000"><span>Brandon</span><strong>$9.000</strong></li>
+        </ol>
+        <ol class="postores" data-postores="5" hidden>
+          <li data-monto="20000"><span>Juan</span><strong>$20.000</strong></li>
+          <li data-monto="19000"><span>Brandon</span><strong>$19.000</strong></li>
+        </ol>
+        <ol class="postores" data-postores="6" hidden>
+          <li data-monto="17000"><span>Juan</span><strong>$17.000</strong></li>
+          <li data-monto="16000"><span>Brandon</span><strong>$16.000</strong></li>
+        </ol>
+      </div>
+    </section>
+
+    <template id="plantilla-postor">
+      <li><span class="nombre-postor"></span><strong class="monto-postor"></strong></li>
+    </template>
+  </section>
+  <dialog id="modal-oferta" aria-labelledby="titulo-modal">
+    <h2 id="titulo-modal">¡Gracias por tu oferta!</h2>
+    <p>Registramos tus datos y tu oferta. Ya podés verla en la lista de postores.</p>
+    <p>El cobro se realizará al cierre de la subasta, el 1 de abril de 2027 a las 23:59 h, únicamente si tu oferta es la ganadora.</p>
+    <button type="button" class="btn btn-primary" id="cerrar-modal">Entendido</button>
+  </dialog>
+  <dialog id="modal-datos" aria-labelledby="titulo-datos">
+    <h2 id="titulo-datos">Revisá tus datos</h2>
+    <p id="aviso-datos"></p>
+    <button type="button" class="btn btn-primary" id="cerrar-aviso">Entendido</button>
+  </dialog>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
